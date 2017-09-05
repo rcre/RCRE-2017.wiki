@@ -62,7 +62,7 @@ Close issue in Github
 ## DNS and Domains
 
 - http://resource.properties redirects to https://rcre.com/search-properties/
-- 
+- https://rcre.com is the default not "www"
 
 ## Post Types
 
