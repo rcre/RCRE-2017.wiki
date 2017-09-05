@@ -31,11 +31,11 @@ Close issue in Github
 
 ### Vesioning
 
-> 0.01 - Quick fixes and emergency problems (~ As Requested)
+> 0.0.1 - Quick fixes and emergency problems (~ As Requested)
 
-> 0.10 - Major fixes and adding minor features (~ Weekly)
+> 0.1.0 - Major fixes and adding minor features (~ Weekly)
 
-> 1.00 - Major Enhancements and Features are added (~ Monthly)
+> 1.0.0 - Major Enhancements and Features are added (~ Monthly)
 
 ## General
 
@@ -44,9 +44,8 @@ Close issue in Github
 
 ## Image Standards
 
-- Header photo dimensions?
+- Header photo dimensions are 1920px x 1080px
 - Social Media photo dimensions?
-
 - Case study logos should be saved as 90px wide
 
 ## Analytics
@@ -67,8 +66,6 @@ Close issue in Github
 ## Post Types
 
 ### employee
-
-#### Post Fields
 
 -
 
