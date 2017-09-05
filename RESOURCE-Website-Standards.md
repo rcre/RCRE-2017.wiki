@@ -32,7 +32,9 @@ Close issue in Github
 ### Vesioning
 
 > 0.01 - Quick fixes and emergency problems (~ As Requested)
+
 > 0.10 - Major fixes and adding minor features (~ Weekly)
+
 > 1.00 - Major Enhancements and Features are added (~ Monthly)
 
 ## General
